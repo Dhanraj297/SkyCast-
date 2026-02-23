@@ -1,0 +1,5 @@
+{
+  "name": "SkyCast Weather",
+  "description": "A comprehensive weather application featuring hourly and weekly forecasts, location-based data, offline support, and interactive temperature visualizations.",
+  "requestFramePermissions": ["geolocation"]
+}
